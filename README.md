@@ -14,6 +14,7 @@ A SourceMod plugin for Left 4 Dead 2 that makes common infected only killable by
 
 - [Metamod:Source](https://www.sourcemm.net/downloads.php?branch=stable) (Windows, L4D2)
 - [SourceMod](https://www.sourcemod.net/downloads.php?branch=stable) (Windows, L4D2)
+- L4D2 must be launched with `-insecure` (see Step 4 below)
 
 ## Installation (Step by Step)
 
@@ -63,3 +64,27 @@ After first run, a config file is created at:
 `left4dead2/cfg/sourcemod/headshot_only.cfg`
 
 Set `sm_headshot_only "0"` to disable by default.
+
+## Disabling / Enabling the Plugin
+
+You don't need to delete the plugin to disable it.
+
+**To disable:** Move `headshot_only.smx` from `plugins\` to `plugins\disabled\`:
+```
+left4dead2\addons\sourcemod\plugins\disabled\headshot_only.smx
+```
+
+**To enable:** Move it back to `plugins\`:
+```
+left4dead2\addons\sourcemod\plugins\headshot_only.smx
+```
+
+Restart the game after moving the file.
+
+## Playing on Official Servers
+
+This plugin requires the `-insecure` launch option, which prevents you from joining VAC-secured servers. To play on official servers again:
+
+1. Right-click **Left 4 Dead 2** in Steam > **Properties**
+2. Remove `-insecure` from Launch Options
+3. Restart the game
